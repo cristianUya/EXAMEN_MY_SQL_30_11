@@ -42,14 +42,5 @@ Las entidades principales son:
 - Una asignación se considera actual cuando `fecha_fin` está en `NULL`.
 - Para saber si una sustitución está activa se compara la fecha actual con `fecha_inicio` y `fecha_fin`.
 
-## Diagrama
-El archivo `modelo_logico.mmd` contiene el diagrama en sintaxis Mermaid. Se puede visualizar pegando su contenido en Mermaid Live Editor o en un editor compatible. Para la evidencia solicitada, abrir el diagrama y tomar una captura de pantalla donde se vean las entidades y relaciones.
-
-## Repositorio de GitHub
-1. Crear un repositorio nuevo y seleccionar la opción **Private**.
-2. Subir estos archivos a la raíz del repositorio.
-3. En **Settings > Collaborators**, invitar las cuentas de GitHub que indique el instructor.
-4. Verificar que los archivos quedaron cargados correctamente.
-
 ## Consultas
 Las 20 consultas solicitadas están explicadas y desarrolladas en el archivo `03_consultas.sql`. Se pueden ejecutar después de cargar la estructura y los datos de prueba.
