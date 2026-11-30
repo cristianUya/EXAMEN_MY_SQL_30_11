@@ -7,7 +7,6 @@ Este proyecto organiza la información de médicos, empleados, pacientes, horari
 - `01_estructura.sql`: crea la base de datos y sus tablas, claves primarias y foráneas.
 - `02_datos.sql`: agrega datos de prueba para comprobar el funcionamiento.
 - `03_consultas.sql`: contiene las 20 consultas solicitadas y una explicación corta.
-- `modelo_logico.mmd`: diagrama entidad-relación en formato Mermaid.
 
 ## Cómo ejecutar
 1. Abrir MySQL Workbench o phpMyAdmin.
